@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" 
+         id="WebApp_ID" version="4.0">
+
+    <display-name>JobPortal</display-name>
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+    <servlet>
+        <servlet-name>ApplyJob</servlet-name>
+        <servlet-class>com.jobportal.controller.ApplyJobServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>Job</servlet-name>
+        <servlet-class>com.jobportal.controller.JobServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>Login</servlet-name>
+        <servlet-class>com.jobportal.controller.LoginServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>Logout</servlet-name>
+        <servlet-class>com.jobportal.controller.LogoutServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>Register</servlet-name>
+        <servlet-class>com.jobportal.controller.RegisterServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>UserManagement</servlet-name>
+        <servlet-class>com.jobportal.controller.UserManagementServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>ApplyJob</servlet-name>
+        <url-pattern>/ApplyJobServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>Job</servlet-name>
+        <url-pattern>/JobServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>Login</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>Logout</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>Register</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>UserManagement</servlet-name>
+        <url-pattern>/userManagement</url-pattern>
+    </servlet-mapping>
+    
+    </web-app>
